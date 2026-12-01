@@ -5,11 +5,9 @@ const DIR = __dirname;
 const OUT = process.argv[2];
 const b64 = f => 'data:image/png;base64,' + fs.readFileSync(path.join(DIR, f)).toString('base64');
 const LOGO_D = b64('logo_dark.png'), LOGO_L = b64('logo_light.png'), PORTRAIT = b64('portrait.png');
-const TAG = 'NERVENSYSTEM';
-const N = 9;
-
-const slides = [
-  { kind: 'cover', kicker: 'Dein Körper im Alltag',
+// Texte kommen aus <ordner>/texte.json ({tag, slides}); ohne Datei gilt das Beispiel unten.
+const DEFAULT_TAG = 'NERVENSYSTEM';
+const DEFAULT_SLIDES = [  { kind: 'cover', kicker: 'Dein Körper im Alltag',
     h: 'Dein Körper ist schneller als dein Kopf.', it: 'Und das ist eigentlich gut so.' },
   { kicker: 'Du kennst das',
     h: 'Das Handy vibriert: «Hast du morgen kurz Zeit?»',
@@ -37,10 +35,16 @@ const slides = [
     p: 'Wenn du lernen willst, wie Kopf und Körper wieder zusammenarbeiten: 1:1 Coaching und WhatsApp-Community findest du im Profil.',
     btn: 'Links im Profil' },
 ];
+const TF = path.join(OUT, 'texte.json');
+const CFG = fs.existsSync(TF) ? JSON.parse(fs.readFileSync(TF, 'utf8')) : {};
+const TAG = CFG.tag || DEFAULT_TAG;
+const slides = CFG.slides || DEFAULT_SLIDES;
+const N = slides.length;
+const PULSE_D = 'M0 170 H300 L340 170 L370 120 L400 170 L440 170 L470 40 L510 270 L550 110 L580 170 L640 170 L670 140 L700 170 H1080';
 
-const pulse = `<svg class="pulse" viewBox="0 0 1080 300" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e3c27a" stop-opacity="0"/><stop offset=".35" stop-color="#e3c27a" stop-opacity=".9"/><stop offset=".7" stop-color="#e3c27a" stop-opacity=".9"/><stop offset="1" stop-color="#e3c27a" stop-opacity="0"/></linearGradient><filter id="f"><feGaussianBlur stdDeviation="6"/></filter></defs>
-<path d="M0 170 H300 L340 170 L370 120 L400 170 L440 170 L470 40 L510 270 L550 110 L580 170 L640 170 L670 140 L700 170 H1080" fill="none" stroke="url(#g)" stroke-width="14" filter="url(#f)" opacity=".5"/>
-<path d="M0 170 H300 L340 170 L370 120 L400 170 L440 170 L470 40 L510 270 L550 110 L580 170 L640 170 L670 140 L700 170 H1080" fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/></svg>`;
+const pulse = d => `<svg class="pulse" viewBox="0 0 1080 300" preserveAspectRatio="none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e3c27a" stop-opacity="0"/><stop offset=".35" stop-color="#e3c27a" stop-opacity=".9"/><stop offset=".7" stop-color="#e3c27a" stop-opacity=".9"/><stop offset="1" stop-color="#e3c27a" stop-opacity="0"/></linearGradient><filter id="f"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<path d="${d}" fill="none" stroke="url(#g)" stroke-width="14" filter="url(#f)" opacity=".5"/>
+<path d="${d}" fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/></svg>`;
 
 function dots(i, gold) {
   let s = '<div class="dots">';
@@ -53,7 +57,7 @@ function html(s, i) {
   const logo = gold ? LOGO_L : LOGO_D;
   let body = '';
   if (s.kind === 'cover') {
-    body = `${pulse}<div class="content bottom"><div class="kicker">${s.kicker}</div><h1 class="big">${s.h} <em>${s.it}</em></h1></div>`;
+    body = `${pulse(s.path || PULSE_D)}<div class="content bottom"><div class="kicker">${s.kicker}</div><h1 class="big">${s.h} <em>${s.it}</em></h1></div>`;
   } else if (s.kind === 'quote') {
     body = `<div class="content"><div class="q">“</div><h2 class="it">${s.it}</h2><p>${s.p}</p></div>`;
   } else if (s.kind === 'cta') {
