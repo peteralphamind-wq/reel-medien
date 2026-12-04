@@ -1,0 +1,33 @@
+{
+  "tag": "HYPNOSE",
+  "slides": [
+    { "kind": "cover", "kicker": "Hypnose ohne Show",
+      "path": "M0 160 C135 40 270 40 405 160 S675 280 810 160 S1000 60 1080 90",
+      "h": "Du warst heute schon in Trance.", "it": "Ganz ohne Pendel." },
+    { "kicker": "Du kennst das",
+      "h": "Du schaust im Zug aus dem Fenster, und plötzlich bist du schon in Brig.",
+      "p": "Die Durchsage hast du trotzdem gehört. Du warst nicht weg, du warst einfach ganz bei dir." },
+    { "kicker": "Was da passiert",
+      "h": "Das war eine Alltagstrance.",
+      "p": "Deine Aufmerksamkeit geht nach innen, und der Rest wird leiser. Das kennt dein Kopf längst, beim Lesen, beim Joggen oder unter der Dusche." },
+    { "kind": "quote",
+      "it": "«Bei Hypnose verliere ich doch die Kontrolle.» Eher im Gegenteil.",
+      "p": "Du hörst alles, du kannst jederzeit die Augen öffnen, und du machst nichts, was du nicht willst. Die Bühnenshow ist eben eine Show." },
+    { "num": "1", "kicker": "Ruhig werden",
+      "h": "Schau auf einen Punkt und atme langsam aus.",
+      "p": "Lass den Blick dort ruhen, bis die Augen von selber etwas schwer werden. Dann darfst du sie einfach schliessen." },
+    { "num": "2", "kicker": "Nach innen gehen",
+      "h": "Stell dir einen Ort vor, an dem du dich wohlfühlst.",
+      "p": "Was siehst du dort, was hörst du, wie riecht es? Je mehr Einzelheiten du entdeckst, desto mehr bist du dort." },
+    { "num": "3", "kicker": "Zurückkommen",
+      "h": "Zähl langsam von eins bis fünf.",
+      "p": "Bei fünf öffnest du die Augen, streckst dich und nimmst ein Stück von dieser Ruhe mit in den Tag." },
+    { "kind": "gold", "kicker": "Der Punkt",
+      "h": "Trance ist nichts Mystisches.", "it": "Du kennst sie schon längst.",
+      "p": "Neu ist nur, dass du sie jetzt bewusst nutzen kannst." },
+    { "kind": "cta",
+      "h": "Speicher dir das für deine nächste Pause.",
+      "p": "Wenn du so einen Zustand einmal begleitet erleben willst, findest du das 1:1 Coaching und die WhatsApp-Community im Profil.",
+      "btn": "Links im Profil" }
+  ]
+}
