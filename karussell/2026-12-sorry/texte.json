@@ -1,0 +1,33 @@
+{
+  "tag": "SELBSTWERT",
+  "slides": [
+    { "kind": "cover", "kicker": "Dein Selbstwert im Alltag",
+      "path": "M0 260 C200 260 300 230 420 190 S700 90 1080 60",
+      "h": "Du sagst «Sorry», wenn dich jemand anrempelt.", "it": "Merkst du was?" },
+    { "kicker": "Du kennst das",
+      "h": "Im Coop rempelt dich jemand an, und du entschuldigst dich.",
+      "p": "Du schreibst «Sorry für die Störung» in jede zweite Mail und fragst «Darf ich kurz?», bevor du überhaupt etwas sagst." },
+    { "kicker": "Was da passiert",
+      "h": "Du machst dich kleiner, als du bist.",
+      "p": "Jedes unnötige Sorry sagt dir selber leise: Ich nehme zu viel Platz ein. Und dein Kopf glaubt mit der Zeit, was er oft genug hört." },
+    { "kind": "quote",
+      "it": "«Das ist doch einfach Höflichkeit.» Höflich bist du auch ohne Entschuldigung.",
+      "p": "Freundlich sein heisst nicht, dass du dich für dein Dasein entschuldigen musst." },
+    { "num": "1", "kicker": "Zählen",
+      "h": "Zähl einen Tag lang deine Sorrys.",
+      "p": "Nicht schimpfen, nur zählen. Die meisten staunen am Abend, wie oft sie sich entschuldigt haben, ohne etwas falsch gemacht zu haben." },
+    { "num": "2", "kicker": "Tauschen",
+      "h": "Mach aus Sorry ein Danke.",
+      "p": "Statt «Sorry, dass ich zu spät bin» sagst du «Danke, dass du gewartet hast». Der andere fühlt sich gesehen, und du bleibst gerade stehen." },
+    { "num": "3", "kicker": "Platz nehmen",
+      "h": "Sag deinen Satz ohne Weichmacher.",
+      "p": "Lass «nur kurz», «eigentlich» und «falls es nicht stört» weg. Füsse fest am Boden, ein ganzer Satz, fertig." },
+    { "kind": "gold", "kicker": "Der Punkt",
+      "h": "Du darfst Platz einnehmen.", "it": "Ganz ohne Entschuldigung.",
+      "p": "Andere fühlen sich mit dir nicht wohler, nur weil du dich kleiner machst." },
+    { "kind": "cta",
+      "h": "Speicher dir das für dein nächstes Sorry.",
+      "p": "Wenn du lernen willst, mit mehr Selbstwert aufzutreten, findest du das 1:1 Coaching und das Seminar im Profil.",
+      "btn": "Links im Profil" }
+  ]
+}
