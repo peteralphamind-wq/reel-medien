@@ -1,0 +1,18 @@
+{
+  "tag": "WEBINAR",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "Morgen um 09:00 Uhr",
+      "path": "M0 260 C200 260 300 230 420 190 S700 90 1080 60",
+      "h": "Die Muster, die dich bremsen.",
+      "it": "Kostenloses Webinar, live per Zoom."
+    },
+    {
+      "kind": "cta",
+      "h": "Schreib mir WEBINAR.",
+      "p": "Morgen, Samstag, 30. Januar, 09:00 bis 09:45 Uhr. Ich schicke dir den Zugangslink.",
+      "btn": "Schreib mir WEBINAR"
+    }
+  ]
+}

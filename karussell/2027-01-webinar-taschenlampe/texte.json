@@ -1,0 +1,23 @@
+{
+  "tag": "WEBINAR",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "Selbsthypnose",
+      "path": "M0 160 C135 40 270 40 405 160 S675 280 810 160 S1000 60 1080 90",
+      "h": "Selbsthypnose ist wie eine Taschenlampe",
+      "it": "für das, was im Hintergrund mitläuft."
+    },
+    {
+      "kicker": "Live dabei",
+      "h": "Du erlebst eine kurze Selbsthypnose live mit mir.",
+      "p": "Ruhig und für Einsteiger geeignet."
+    },
+    {
+      "kind": "cta",
+      "h": "Schreib mir WEBINAR.",
+      "p": "Kostenloses Webinar «Die Muster, die dich bremsen». Samstag, 30. Januar, 09:00 bis 09:45 Uhr, live per Zoom.",
+      "btn": "Schreib mir WEBINAR"
+    }
+  ]
+}

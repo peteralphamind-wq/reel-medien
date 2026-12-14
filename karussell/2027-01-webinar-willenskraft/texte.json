@@ -1,0 +1,23 @@
+{
+  "tag": "WEBINAR",
+  "slides": [
+    {
+      "kind": "cover",
+      "kicker": "Webinar am 30. Januar",
+      "path": "M0 260 C200 260 300 230 420 190 S700 90 1080 60",
+      "h": "Warum Willenskraft allein selten reicht.",
+      "it": "Was läuft im Hintergrund mit?"
+    },
+    {
+      "kicker": "Du kennst das",
+      "h": "Ein guter Vorsatz, der nach zwei Wochen kippt.",
+      "p": "Oder dieselbe Reaktion in derselben Situation."
+    },
+    {
+      "kind": "cta",
+      "h": "Schreib mir WEBINAR.",
+      "p": "Kostenloses Webinar «Die Muster, die dich bremsen». Samstag, 30. Januar, 09:00 bis 09:45 Uhr, live per Zoom.",
+      "btn": "Schreib mir WEBINAR"
+    }
+  ]
+}
