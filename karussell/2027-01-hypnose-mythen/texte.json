@@ -1,0 +1,33 @@
+{
+  "tag": "HYPNOSE",
+  "slides": [
+    { "kind": "cover", "kicker": "Hypnose ohne Showbühne",
+      "path": "M0 230 C200 240 330 200 480 170 S770 110 1080 70",
+      "h": "Nein, in Hypnose gackerst du nicht wie ein Huhn.", "it": "Was wirklich passiert." },
+    { "kicker": "Du kennst das",
+      "h": "Beim Wort Hypnose denkst du an Pendel und Bühnenshow.",
+      "p": "Jemand schnippt, und ein erwachsener Mensch tanzt vor Publikum den Ententanz. Kein Wunder, lassen viele lieber die Finger davon." },
+    { "kicker": "Was da passiert",
+      "h": "Trance ist ein Zustand, den du längst kennst.",
+      "p": "Wie wenn du so in ein Buch vertieft bist, dass du die Durchsage im Zug verpasst. Deine Aufmerksamkeit wird eng und tief, und du bist trotzdem die ganze Zeit da." },
+    { "kind": "quote",
+      "it": "«Und wenn ich dann Dinge sage, die ich nicht will?»",
+      "p": "Du bleibst die ganze Zeit wach genug, um Nein zu sagen. Du hörst alles mit und entscheidest selber, was du annimmst." },
+    { "num": "1", "kicker": "Mythos Kontrolle",
+      "h": "Du behältst das Steuer in der Hand.",
+      "p": "Du kannst jederzeit die Augen öffnen, dich bewegen oder etwas sagen. Hypnose ist kein Schalter, den jemand anderes für dich umlegt." },
+    { "num": "2", "kicker": "Mythos Schlaf",
+      "h": "Du schläfst nicht ein.",
+      "p": "Viele erleben es wie ein angenehmes Dösen am Sonntagnachmittag. Der Körper ist ganz entspannt, und der Kopf ist dabei erstaunlich wach." },
+    { "num": "3", "kicker": "Mythos Willensschwäche",
+      "h": "Es klappt nicht nur bei «Schwachen».",
+      "p": "Eher umgekehrt: Wer sich gut konzentrieren und auf innere Bilder einlassen kann, findet oft leichter in die Trance." },
+    { "kind": "gold", "kicker": "Zum Mitnehmen",
+      "h": "Jede Hypnose ist im Grunde Selbsthypnose.", "it": "Du gehst den Weg selber.",
+      "p": "Wer dich begleitet, zeigt dir nur die Richtung. Das Tempo bestimmst du." },
+    { "kind": "cta",
+      "h": "Speicher dir das für die nächste Hypnose-Diskussion.",
+      "p": "Schreib mir HYPNOSE in die DM, dann schick ich dir die drei Mythen als Bild fürs Handy. Wenn du Hypnose selber erleben willst, findest du das 1:1 Coaching und das Seminar im Profil.",
+      "btn": "Schreib HYPNOSE" }
+  ]
+}
