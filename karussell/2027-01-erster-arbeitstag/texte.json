@@ -1,0 +1,33 @@
+{
+  "tag": "NERVENSYSTEM",
+  "slides": [
+    { "kind": "cover", "kicker": "Zurück aus den Ferien",
+      "path": "M0 260 C210 255 330 215 470 180 S790 100 1080 75",
+      "h": "Erster Arbeitstag, und dein Puls ist schon vor dem Kaffee oben.", "it": "Das ist kein Charakterfehler." },
+    { "kicker": "Du kennst das",
+      "h": "Du klappst den Laptop auf, und das Postfach quillt über.",
+      "p": "Gestern noch Pyjama und Guetzli, heute ein Berg ungelesener Mails, drei Anrufe in Abwesenheit und das Gefühl, dass alle schon wieder auf hundert sind ausser dir." },
+    { "kicker": "Was da passiert",
+      "h": "Dein Nervensystem fährt nicht auf Knopfdruck hoch.",
+      "p": "Wie ein Auto, das nach zwei Wochen in der Garage steht: Wenn du sofort Vollgas gibst, stottert der Motor. Dein Körper braucht ein paar Minuten, um vom Ferienmodus in den Alltag zu schalten." },
+    { "kind": "quote",
+      "it": "«Ich muss heute einfach alles aufholen.»",
+      "p": "Genau dieser Satz macht den Druck. Aufholen kannst du in einer Woche, nicht an einem Morgen." },
+    { "num": "1", "kicker": "Ankommen",
+      "h": "Starte nicht mit dem Posteingang.",
+      "p": "Nimm dir zuerst zehn Minuten, schreib drei Dinge auf, die heute wirklich zählen, und mach erst dann die Mails auf. So bestimmst du den Tag und nicht dein Postfach." },
+    { "num": "2", "kicker": "Zwischendurch",
+      "h": "Steh regelmässig kurz auf.",
+      "p": "Ein Glas Wasser holen, einmal ans Fenster, ein paar Mal lang ausatmen. Das klingt banal, holt dein System aber jedes Mal ein Stück runter." },
+    { "num": "3", "kicker": "Feierabend",
+      "h": "Mach bewusst Schluss.",
+      "p": "Laptop zu, Jacke an, einmal tief durchatmen und innerlich sagen: Für heute ist fertig. Dein Körper lernt so, dass auf Anspannung wieder Ruhe folgt." },
+    { "kind": "gold", "kicker": "Dein Satz für den ersten Tag",
+      "h": "«Ich muss heute nicht alles aufholen.»", "it": "Eins nach dem anderen.",
+      "p": "Sag ihn dir, bevor du den Laptop aufklappst. Der Berg wird nicht kleiner, wenn du ihn auf einmal anschaust." },
+    { "kind": "cta",
+      "h": "Speicher dir das für deinen ersten Arbeitstag.",
+      "p": "Schreib mir START in die DM, dann schick ich dir die drei Schritte als Bild fürs Handy. Wenn du dein Nervensystem besser kennenlernen willst, findest du das 1:1 Coaching und die WhatsApp-Community im Profil.",
+      "btn": "Schreib START" }
+  ]
+}

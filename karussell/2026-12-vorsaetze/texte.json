@@ -1,0 +1,33 @@
+{
+  "tag": "UNTERBEWUSSTSEIN",
+  "slides": [
+    { "kind": "cover", "kicker": "Bevor du deine Vorsätze schreibst",
+      "path": "M0 250 C180 250 320 210 470 180 S780 100 1080 80",
+      "h": "Dein Unterbewusstsein überhört das Wort «nicht».", "it": "Darum scheitern so viele Vorsätze." },
+    { "kicker": "Du kennst das",
+      "h": "«Nächstes Jahr bin ich nicht mehr so gestresst.»",
+      "p": "Oder nicht mehr so viel am Handy, nicht mehr ständig Ja sagen, nicht mehr so viel Schoggi. Klingt vernünftig, und im Februar ist trotzdem alles wieder beim Alten." },
+    { "kicker": "Was da passiert",
+      "h": "Denk jetzt bitte nicht an einen rosa Elefanten.",
+      "p": "Zu spät, oder? Dein Unterbewusstsein denkt in Bildern, und für «nicht» gibt es kein Bild. Wer sich «nicht mehr gestresst» vornimmt, sieht vor dem inneren Auge vor allem eines: Stress." },
+    { "kind": "quote",
+      "it": "«Das ist doch nur Wortklauberei.»",
+      "p": "Wäre es, wenn dein Kopf nur lesen würde. Er macht aber aus jedem Satz einen kleinen Film, und dieser Film bestimmt, wohin du läufst." },
+    { "num": "1", "kicker": "Umdrehen",
+      "h": "Schreib auf, was du stattdessen willst.",
+      "p": "Aus «nicht mehr so gestresst» wird «Ich gehe ruhig durch meinen Tag». Frag dich bei jedem Vorsatz einfach: Und was will ich dann?" },
+    { "num": "2", "kicker": "Bild machen",
+      "h": "Mach daraus eine Szene, die du sehen kannst.",
+      "p": "Wo bist du, was machst du, wie fühlt es sich an? Zum Beispiel: Sonntagmorgen, du sitzt mit einem Kaffee da, und das Handy liegt im anderen Zimmer." },
+    { "num": "3", "kicker": "Wiederholen",
+      "h": "Schau dir die Szene jeden Abend kurz an.",
+      "p": "Eine Minute vor dem Einschlafen reicht. Dein Unterbewusstsein lernt durch Wiederholung und nicht durch einen einzigen guten Vorsatz an Silvester." },
+    { "kind": "gold", "kicker": "Deine Frage für 2027",
+      "h": "«Was will ich stattdessen?»", "it": "Sag deinem Kopf, wohin du gehst.",
+      "p": "Stell sie dir bei jedem Vorsatz, bevor du ihn aufschreibst. Dann zeigt dein Film nach vorne statt zurück." },
+    { "kind": "cta",
+      "h": "Speicher dir das für Silvester.",
+      "p": "Schreib mir VORSATZ in die DM, dann schick ich dir die drei Schritte als Bild fürs Handy. Wenn du tiefer gehen willst, findest du das 1:1 Coaching und die NLP-Ausbildung im Profil.",
+      "btn": "Schreib VORSATZ" }
+  ]
+}

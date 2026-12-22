@@ -1,0 +1,33 @@
+{
+  "tag": "SELBSTWERT",
+  "slides": [
+    { "kind": "cover", "kicker": "Dein Selbstwert im Alltag",
+      "path": "M0 250 C200 250 330 205 480 175 S780 105 1080 70",
+      "h": "Jemand lobt dich, und du sagst: «Ach, das war doch nichts.»", "it": "Doch, war es." },
+    { "kicker": "Du kennst das",
+      "h": "Ein Kompliment, und du winkst sofort ab.",
+      "p": "«Schöner Pulli!» «Ach, der ist uralt, war im Ausverkauf.» «Gute Präsentation!» «Hab ich schnell zusammengeschustert.» Du schiebst das Lob weg, bevor es überhaupt ankommt." },
+    { "kicker": "Was da passiert",
+      "h": "Du lässt das Gute gar nicht erst rein.",
+      "p": "Wie wenn dir jemand ein Geschenk hinhält und du die Tür zumachst, bevor er es dir geben kann. Dein Bild von dir bleibt, wie es ist, weil nichts Neues dazukommen darf." },
+    { "kind": "quote",
+      "it": "«Ich will halt nicht eingebildet wirken.»",
+      "p": "Verständlich. Nur ist ein ehrliches Danke nicht eingebildet, es ist einfach freundlich, zu dir und zum anderen." },
+    { "num": "1", "kicker": "Danke sagen",
+      "h": "Sag einfach Danke. Punkt.",
+      "p": "Ohne «aber», ohne Erklärung und ohne schnelles Gegenkompliment. Das fühlt sich die ersten Male komisch an, und genau das ist das Training." },
+    { "num": "2", "kicker": "Kurz spüren",
+      "h": "Lass das Lob einen Atemzug lang da.",
+      "p": "Bevor dein Kopf etwas Kleinmachendes sucht, atmest du einmal ruhig aus und lässt den Satz wirken. Ein Atemzug reicht schon." },
+    { "num": "3", "kicker": "Sammeln",
+      "h": "Schreib das Lob am Abend auf.",
+      "p": "Eine Notiz im Handy genügt. An Tagen, an denen du an dir zweifelst, hast du dann Beweise schwarz auf weiss." },
+    { "kind": "gold", "kicker": "Dein Satz fürs nächste Kompliment",
+      "h": "«Danke, das freut mich.»", "it": "Mehr braucht es nicht.",
+      "p": "Vier Wörter, und du nimmst an, was dir jemand schenken wollte." },
+    { "kind": "cta",
+      "h": "Speicher dir das fürs nächste Kompliment.",
+      "p": "Schreib mir DANKE in die DM, dann schick ich dir die drei Schritte als Bild fürs Handy. Wenn du an deinem Selbstwert arbeiten willst, findest du das 1:1 Coaching und das Seminar im Profil.",
+      "btn": "Schreib DANKE" }
+  ]
+}

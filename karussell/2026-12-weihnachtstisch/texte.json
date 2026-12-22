@@ -1,0 +1,33 @@
+{
+  "tag": "NERVENSYSTEM",
+  "slides": [
+    { "kind": "cover", "kicker": "Weihnachten mit der Familie",
+      "path": "M0 240 C220 250 320 200 460 170 S760 110 1080 70",
+      "h": "Du bist erwachsen und wirst am Familientisch wieder zwölf.", "it": "Das ist dein Nervensystem." },
+    { "kicker": "Du kennst das",
+      "h": "Ein Satz von der Tante, und du bist sofort auf hundert.",
+      "p": "«Und, immer noch keine Freundin?» oder «Isst du jetzt schon wieder kein Fleisch?» Und schon sitzt du da wie früher, mit rotem Kopf und Puls im Hals." },
+    { "kicker": "Was da passiert",
+      "h": "Dein Körper erinnert sich schneller als dein Kopf.",
+      "p": "Wie bei einem alten Lied, das du nach zwanzig Jahren sofort mitsingst. Der gleiche Tisch, die gleichen Stimmen, und dein Nervensystem spielt das alte Programm ab, bevor du überhaupt nachdenken kannst." },
+    { "kind": "quote",
+      "it": "«Dieses Jahr bleibe ich einfach ruhig.»",
+      "p": "Guter Vorsatz. Nur hört dein Nervensystem nicht auf Vorsätze, es hört auf deinen Körper." },
+    { "num": "1", "kicker": "Vorher",
+      "h": "Bleib fünf Minuten im Auto sitzen.",
+      "p": "Bevor du klingelst, atmest du ein paar Mal ruhig ein und doppelt so lang wieder aus. So kommst du schon entspannt an und nicht erst nach dem Dessert." },
+    { "num": "2", "kicker": "Mittendrin",
+      "h": "Erst beide Füsse auf den Boden, dann antworten.",
+      "p": "Wenn der Satz kommt, spürst du kurz deine Fusssohlen und atmest einmal aus. Das sind zwei Sekunden, und genau die fehlen dir sonst." },
+    { "num": "3", "kicker": "Rausgehen",
+      "h": "Hol dir draussen frische Luft.",
+      "p": "Kurz auf den Balkon oder den Müll runterbringen ist keine Flucht. Kalte Luft und ein paar Schritte holen dein System wieder runter." },
+    { "kind": "gold", "kicker": "Dein Satz für den Ernstfall",
+      "h": "«Ich muss das jetzt nicht klären.»", "it": "Heute ist Weihnachten.",
+      "p": "Sag ihn dir innerlich vor, wenn es am Tisch heiss wird. Die Diskussion kann warten, dein Abend nicht." },
+    { "kind": "cta",
+      "h": "Speicher dir das für Heiligabend.",
+      "p": "Schreib mir RUHE in die DM, dann schick ich dir die drei Schritte als Bild fürs Handy. Wenn du tiefer gehen willst, findest du das 1:1 Coaching und die WhatsApp-Community im Profil.",
+      "btn": "Schreib RUHE" }
+  ]
+}
