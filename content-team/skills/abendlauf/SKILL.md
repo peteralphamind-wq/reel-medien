@@ -15,7 +15,7 @@ Vorbereitung: `ueber-uns.md` und `zentrale.md` lesen, dann `posts`, `lernen`, `a
 4. **Nora** sucht, was läuft.
 5. **Luca** schreibt: jeden zweiten Tag ein Skript, dazu den Text für Schritt 6.
 6. **Mia** baut ein Karussell, wenn in den letzten drei Tagen keines dazukam.
-7. **Reto** schneidet neue Rohvideos, **Timo** baut das Test-Reel des Tages.
+7. **Reto** schneidet neue Rohvideos (zuerst Skripte mit `status: aufgenommen` und `rohvideo` aus der Zentrale), **Timo** baut das Test-Reel des Tages.
 8. **Jan** prüft die Stichwörter.
 9. Medien auf den Branch `claude/content-team` von `reel-medien` laden, damit Metricool sie holen kann. Der Ordner ist öffentlich: nur fertige Beiträge, nie Rohvideos, Kundendaten oder Notizen. Links nach dem Muster `https://raw.githubusercontent.com/peteralphamind-wq/reel-medien/claude/content-team/medien/<ordner>/<datei>` und jeden einmal abrufen.
 10. Jeden neuen Beitrag in der Zentrale zurücklesen und gegen `ueber-uns.md` prüfen.

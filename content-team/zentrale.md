@@ -15,6 +15,8 @@ Lesen und schreiben mit den Werkzeugen `db_list`, `db_get`, `db_query`, `db_writ
 | `netzwerke` | `["Instagram","LinkedIn"]` |
 | `caption` | Text zum Beitrag. Peter ändert ihn direkt, seine Fassung gilt |
 | `skript`, `regie` | nur bei `skript` |
+| `rohvideo` | nur bei `skript`: `{"id":"<asset-id>","name","groesse","typ","hochgeladen"}`, Peter lädt es auf der Seite hoch. Privat, nie nach `medien/` |
+| `reel` | nur bei `skript`: Kennung des daraus geschnittenen Reels |
 | `medien` | `[{"id":"<opaque_id>","art":"bild" oder "video","text":"Bildbeschreibung"}]` |
 | `dateien` | öffentliche Links für Metricool, in der richtigen Reihenfolge |
 | `warum` | ein Satz: welche Zahl oder Beobachtung dahintersteckt |
@@ -23,7 +25,7 @@ Lesen und schreiben mit den Werkzeugen `db_list`, `db_get`, `db_query`, `db_writ
 | `metricool` | Nummer nach dem Einplanen |
 | `fehler` | was beim Einplanen schiefging |
 
-Status: `offen` (wartet auf Peter) → `ja`, `aendern` oder `verworfen` (setzt nur Peter) → `eingeplant` oder `fehler` (setzt nur Lea). Skripte: `ja` → `aufgenommen` (Peter) → `geschnitten` (Reto).
+Status: `offen` (wartet auf Peter) → `ja`, `aendern` oder `verworfen` (setzt nur Peter) → `eingeplant` oder `fehler` (setzt nur Lea). Skripte: `ja` → `aufgenommen` (Peter, mit oder ohne `rohvideo`) → `geschnitten` (Reto, sobald das Reel als `offen` in der Zentrale liegt).
 
 **Den Status `ja` und `frei` setzt nur Peter auf der Seite. Kein Agent schreibt ihn je selbst.**
 
