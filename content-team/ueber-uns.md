@@ -27,15 +27,17 @@ Das sind typische Sätze zum Einstimmen. Sie sind keine Kundenzitate und werden 
 Muster im Alltag, Kommunikation, Entscheidungen, innere Bilder und Sätze, Zustand verändern, Gewohnheiten. Am besten etwas, das der Zuschauer sofort am eigenen Körper oder im Gespräch ausprobieren kann.
 In Skripten kommen keine Fachwörter und keine Modellnamen vor. Kein Beitrag verspricht Heilung oder eine Wirkung auf Krankheiten.
 
-**Geführte Übungen** (Peters Entscheid vom 24.12.2026): Mini-Hypnosen mit geschlossenen Augen sind erlaubt und erwünscht, ein bis zwei pro Woche, zwei bis drei Minuten lang. Sie sind das stärkste Format auf dem Kanal. Dafür gilt:
-- Der Zuschauer sitzt oder liegt bequem. Am Anfang steht ein kurzer Hinweis: nicht am Steuer.
-- Alles ist eine Einladung, er bestimmt selbst und kann jederzeit die Augen öffnen.
-- Am Schluss wird er klar zurückgeholt: Finger und Füsse bewegen, tief einatmen, Augen auf.
-- Keine Reise zu schlimmen Erlebnissen, keine Diagnosen, kein «danach bist du geheilt».
+**Geführte Übungen** (Peters Entscheid vom 24.12.2026): Mini-Hypnosen mit geschlossenen Augen sind erlaubt und erwünscht, ein bis zwei pro Woche, eine bis drei Minuten lang. Sie sind das stärkste Format auf dem Kanal. Dafür gilt:
+- Klare Ansagen wie von einem Trainer: «Augen zu.» «Schau hin.» Keine Erlaubnissätze, keine Entschuldigungen.
+- «Nicht am Steuer mitmachen» steht als ein Satz in der Caption, im Skript nicht.
+- Am Schluss kurz und klar zurückholen: «Augen auf.»
 
 ## Ton
 **Diese Stelle allein entscheidet über den Ton. Gilt zurzeit: No-Slop** (Peters Entscheid vom 14.12.2026).
-- Klar, warm, in normalen gesprochenen Sätzen. Skill `no-slop` verwenden, wenn er da ist.
+- **Direkt und fordernd** (Peters Entscheid vom 24.12.2026). Peter spricht starke Leute an, die etwas bewegen wollen. Er sagt ihnen ins Gesicht, wo sie sich drücken und was sie sich einreden, und verlangt am Schluss eine Handlung noch heute. Er schreibt nicht für Menschen in Therapie.
+- Kein Weichspüler: kein «vielleicht», «wenn du magst», «auch das ist in Ordnung», «du kannst jederzeit». Keine Warnhinweise und kein Verständnis für Ausreden im Skript.
+- Angegriffen werden Ausreden und Verhalten, nie Aussehen, Herkunft oder Krankheit. Zugespitzt wird die Haltung, Fakten bleiben wahr.
+- In normalen gesprochenen Sätzen. Skill `no-slop` verwenden, wenn er da ist.
 - Eine konkrete Alltagssituation, ein Gedanke, ein Vorschlag, was der Leser heute tun kann.
 - Jeder Satz folgt aus dem davor. Laut lesen. Was niemand so sagen würde, neu schreiben.
 - Keine Floskeln, keine Slogans, kein «Es ist nicht X, sondern Y».
