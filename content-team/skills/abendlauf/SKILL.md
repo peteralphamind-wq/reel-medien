@@ -17,7 +17,7 @@ Bestellt Peter im Chat etwas Einzelnes, zum Beispiel ein Skript, startest du nur
 2. **Luca**, **Mia**, **Reto** oder **Timo** setzen die Wünsche bei Status `aendern` um.
 3. Liegen schon fünf oder mehr Beiträge offen, geht es bei Schritt 8 weiter.
 4. **Nora** sucht, was läuft.
-5. **Luca** schreibt: jeden zweiten Tag ein Skript, dazu den Text für Schritt 6.
+5. **Luca** schreibt: jeden zweiten Tag ein Skript, davon ein bis zwei pro Woche als geführte Übung, dazu den Text für Schritt 6.
 6. **Mia** baut ein Karussell, wenn in den letzten drei Tagen keines dazukam.
 7. **Reto** schneidet neue Rohvideos (zuerst Skripte mit `status: aufgenommen` und `rohvideo` aus der Zentrale), **Timo** baut das Test-Reel des Tages.
 8. **Jan** prüft die Stichwörter.

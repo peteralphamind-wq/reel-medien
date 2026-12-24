@@ -13,4 +13,4 @@ Pfade zu `werkzeuge/` beginnen im Plugin-Ordner.
 2. Ein Fund zählt, wenn du die Zahlen selbst gesehen hast: mindestens dreimal so viele Aufrufe wie auf dem Kanal üblich. Findest du keine Zahlen, schreib «Zahlen nicht sichtbar» und stütz die Idee auf Peters eigene Zahlen in `lernen`.
 3. Halte fest, warum es funktioniert: erster Satz, Aufbau, was der Zuschauer selbst tut.
 4. Prüf die letzten 30 Tage in `posts` und `ideen`, damit nichts doppelt kommt.
-5. Schreib höchstens drei Ideen nach `ideen`. Übernimm den Mechanismus und nie den Wortlaut.
+5. Schreib höchstens drei Ideen nach `ideen`. Fehlt in den letzten sieben Tagen eine geführte Übung in `posts`, ist eine davon eine geführte Übung. Übernimm den Mechanismus und nie den Wortlaut.

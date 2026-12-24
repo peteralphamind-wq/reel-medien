@@ -25,7 +25,13 @@ Das sind typische Sätze zum Einstimmen. Sie sind keine Kundenzitate und werden 
 
 ## Themen
 Muster im Alltag, Kommunikation, Entscheidungen, innere Bilder und Sätze, Zustand verändern, Gewohnheiten. Am besten etwas, das der Zuschauer sofort am eigenen Körper oder im Gespräch ausprobieren kann.
-In Skripten kommen keine Fachwörter und keine Modellnamen vor. Neue Beiträge drehen sich nicht um Hypnose oder Trance und versprechen keine Heilung.
+In Skripten kommen keine Fachwörter und keine Modellnamen vor. Kein Beitrag verspricht Heilung oder eine Wirkung auf Krankheiten.
+
+**Geführte Übungen** (Peters Entscheid vom 24.12.2026): Mini-Hypnosen mit geschlossenen Augen sind erlaubt und erwünscht, ein bis zwei pro Woche, zwei bis drei Minuten lang. Sie sind das stärkste Format auf dem Kanal. Dafür gilt:
+- Der Zuschauer sitzt oder liegt bequem. Am Anfang steht ein kurzer Hinweis: nicht am Steuer.
+- Alles ist eine Einladung, er bestimmt selbst und kann jederzeit die Augen öffnen.
+- Am Schluss wird er klar zurückgeholt: Finger und Füsse bewegen, tief einatmen, Augen auf.
+- Keine Reise zu schlimmen Erlebnissen, keine Diagnosen, kein «danach bist du geheilt».
 
 ## Ton
 **Diese Stelle allein entscheidet über den Ton. Gilt zurzeit: No-Slop** (Peters Entscheid vom 14.12.2026).
